@@ -1,0 +1,2 @@
+# yorbot
+khusus blog pribadi
